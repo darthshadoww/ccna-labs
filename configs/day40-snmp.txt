@@ -1,0 +1,12 @@
+! Day 40 — SNMP on R1 (agent)
+
+snmp-server community Cisco1 ro
+snmp-server community Cisco2 rw
+
+! PC1 MIB Browser:
+!  Address 192.168.1.254  Port 161
+!  Read Cisco1  Write Cisco2  SNMPv2
+!  Get  .1.3.6.1.2.1.1.3.0   sysUpTime
+!  Get  .1.3.6.1.2.1.1.5.0   sysName
+!  Get  .1.3.6.1.2.1.2.1.0   ifNumber
+!  Set  .1.3.6.1.2.1.1.5.0   hostname (needs Cisco2)

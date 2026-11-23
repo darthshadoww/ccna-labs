@@ -31,6 +31,7 @@ Saved running-configurations and reusable CLI snippets per device.
 | [day36-cdp-lldp.txt](day36-cdp-lldp.txt) | Day 36 CDP & LLDP — lldp transmit/receive |
 | [day37-ntp.txt](day37-ntp.txt) | Day 37 NTP — server, MD5 key, update-calendar |
 | [day39-dhcp.txt](day39-dhcp.txt) | Day 39 DHCP — pools, ip address dhcp, helper |
+| [day40-snmp.txt](day40-snmp.txt) | Day 40 SNMP — Cisco1 ro / Cisco2 rw |
 
 Grab a config from a device with:
 
