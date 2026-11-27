@@ -1,0 +1,18 @@
+! Day 41 — Syslog on R1
+! User jeremy / ccna, enable ccna
+! SRV1 = 192.168.1.100
+
+service timestamps log datetime msec
+
+interface GigabitEthernet0/0
+ no shutdown
+!
+interface GigabitEthernet0/1
+ no shutdown
+!
+logging buffered 8192
+logging host 192.168.1.100
+logging trap debugging
+
+! On the Telnet session (not saved in running-config):
+!   terminal monitor
