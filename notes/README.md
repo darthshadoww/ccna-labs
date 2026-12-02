@@ -28,6 +28,7 @@ Bulk notes taken ~every 10 lectures (authored in Obsidian, exported here as mark
 | [Day 39 — DHCP](day-39-dhcp.md) | IOS DHCP server, client, relay / DORA |
 | [Day 40 — SNMP](day-40-snmp.md) | SNMPv2c communities, Get/Set, MIB-2 OIDs |
 | [Day 41 — Syslog](day-41-syslog.md) | Severity, timestamps, terminal monitor, buffer, logging host |
+| [Day 42 — SSH](day-42-ssh.md) | RSA key, SSH-only VTY, access-class |
 
 ## Suggested cheatsheets to add over time
 
@@ -46,3 +47,4 @@ Bulk notes taken ~every 10 lectures (authored in Obsidian, exported here as mark
 - DHCP — [Day 39](day-39-dhcp.md)
 - SNMP — [Day 40](day-40-snmp.md)
 - Syslog — [Day 41](day-41-syslog.md)
+- SSH — [Day 42](day-42-ssh.md)

@@ -1,0 +1,24 @@
+! Day 42 — SSH on SW2
+! User jeremy / ccna, enable secret ccna
+! VLAN 1: 192.168.2.253/24, default gateway 192.168.2.254
+
+hostname SW2
+enable secret ccna
+username jeremy secret ccna
+ip domain-name jeremysitlab
+! crypto key generate rsa  →  2048 bits
+! key name becomes SW2.jeremysitlab
+! lab text asked for jeremysitlab.com
+
+interface Vlan1
+ ip address 192.168.2.253 255.255.255.0
+ no shutdown
+ip default-gateway 192.168.2.254
+
+access-list 1 permit host 192.168.1.1
+
+line vty 0 15
+ login local
+ exec-timeout 5 0
+ transport input ssh
+ access-class 1 in

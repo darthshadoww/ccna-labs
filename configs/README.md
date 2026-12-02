@@ -33,6 +33,7 @@ Saved running-configurations and reusable CLI snippets per device.
 | [day39-dhcp.txt](day39-dhcp.txt) | Day 39 DHCP — pools, ip address dhcp, helper |
 | [day40-snmp.txt](day40-snmp.txt) | Day 40 SNMP — Cisco1 ro / Cisco2 rw |
 | [day41-syslog.txt](day41-syslog.txt) | Day 41 Syslog — timestamps, buffer 8192, host .100 |
+| [day42-ssh.txt](day42-ssh.txt) | Day 42 SSH — RSA, transport input ssh, ACL 1 |
 
 Grab a config from a device with:
 

@@ -41,7 +41,8 @@ ccna/
 │   ├── day-37-ntp/
 │   ├── day-39-dhcp/
 │   ├── day-40-snmp/
-│   └── day-41-syslog/
+│   ├── day-41-syslog/
+│   └── day-42-ssh/
 ├── configs/       # Saved running-configs & key CLI snippets (.txt)
 ├── notes/         # Study notes, cheatsheets, exam-topic summaries
 └── README.md
@@ -82,6 +83,7 @@ ccna/
 | 39 | [DHCP](labs/day-39-dhcp/) | Server / client / ip helper-address | ✅ writeup · ✅ .pkt · ✅ 2 screenshots |
 | 40 | [SNMP](labs/day-40-snmp/) | SNMPv2c Get/Set · sysUpTime / sysName / ifTable | ✅ writeup · ✅ .pkt · ✅ 7 screenshots |
 | 41 | [Syslog](labs/day-41-syslog/) | Timestamps / terminal monitor / buffer 8192 / logging host | ✅ writeup · ✅ .pkt · ✅ 5 screenshots |
+| 42 | [SSH](labs/day-42-ssh/) | RSA 2048 / SSH-only VTY / ACL permits PC1 only | ✅ writeup · ✅ .pkt · ✅ 3 screenshots |
 
 *(rows added as labs are completed)*
 
